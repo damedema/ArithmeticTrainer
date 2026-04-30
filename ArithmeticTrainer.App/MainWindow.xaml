@@ -1,0 +1,32 @@
+﻿<Window x:Class="ArithmeticTrainer.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ArithmeticTrainer.App"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Список всех тестов" FontFamily="Hack" FontSize="15"/>
+            <ListBox Width="300" Margin="5" x:Name="ListQuestionsAndTests" Height="200">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Width="280">
+                            <StackPanel>
+                                <TextBlock Text="{Binding Title}" FontFamily="Hack" FontSize="16"/>
+                               <TextBlock Text="{Binding CreatedAt, StringFormat=d.MM.y, ConverterCulture=ru}" FontFamily="Hack" FontSize="10" Foreground="Gray"/>
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <Button HorizontalAlignment="Right" Content="открыть тест" FontFamily="Hack" FontSize="11.5" Margin="0 0 5 5" Height="35" Width="95" Click="Button_Click"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+            <Button HorizontalAlignment="Left" VerticalAlignment="Bottom" Content="создать" FontFamily="Hack" FontSize="11.5" Margin="0 0 5 5" Height="45" Width="95" Click="Button_Click_2"/>
+            <Button HorizontalAlignment="Left" VerticalAlignment="Bottom" Content="редактировать" FontFamily="Hack" FontSize="11" Margin="0 0 5 5" Height="40" Width="105"/>
+                <Button HorizontalAlignment="Left" VerticalAlignment="Bottom" Content="удалить" FontFamily="Hack" FontSize="11.5" Margin="0 0 5 5" Height="35" Width="95" Click="Button_Click_1"/>
+        </StackPanel>
+    </Grid>
+</Window>

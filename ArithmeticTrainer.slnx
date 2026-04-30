@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ArithmeticTrainer.App/ArithmeticTrainer.App.csproj" />
+  <Project Path="ArithmeticTrainer.Core/ArithmeticTrainer.Core.csproj" />
+</Solution>
